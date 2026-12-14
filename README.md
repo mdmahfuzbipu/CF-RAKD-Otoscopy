@@ -11,7 +11,9 @@ How much influence should a teacher have on each training image? In cross-fitted
 
 ## Scope of this release
 
-This notebook was recovered from Kaggle execution history. It contains 32 code cells through K15. The superseded first K01 cell was omitted because it failed to resolve the KPJ effusion folder. Outputs were removed. The remaining code was syntax-checked, but a full clean-session rerun has not been verified.
+This release combines the original Kaggle export with its archived execution history. It contains 32 code cells and 32 Markdown headings through K15. Cells 08, 09 and 10 were commented out in the export. Their executable versions were restored from the archive after checking that the uncommented Python syntax trees matched. The Figshare experiments follow their recorded execution order, with EfficientNet-B0 before MobileNetV3-Small.
+
+Saved outputs, execution counters and Kaggle session metadata were removed. The session-specific K16 packaging cell was omitted because it reads notebook history and expects the original publication archive checksum. All 32 code cells passed Python syntax checks. A full clean-session rerun has not been verified.
 
 The notebook includes the original Figshare experiments and the KPJ seed analysis. The later Figshare replication at seeds 123 and 2026 ran in a separate session and is outside this release. Historical RQ numbers in cell comments reflect the original experiment plan. The manuscript consolidates them into four questions.
 
@@ -26,7 +28,7 @@ Obtain the images separately under the terms of the source repositories.
 
 1. Import the notebook into Kaggle and enable a GPU. The archived run used a Tesla T4, Python 3.13.16, PyTorch 2.11.0+cu130 and CUDA 13.0. Allow access to pretrained torchvision weights.
 2. Attach both datasets. The original Kaggle mount was specific to the authors. Search all cells for `/kaggle/input/datasets/mahfuzhossain/` and adjust the paths to your mount. The expected layout is shown below. Preserve the source class folder names.
-3. Use a fresh working directory. Run the cells in order in the same kernel. Check the inventory and split counts before training. If a verification fails, check paths, versions and image identities before continuing.
+3. Use a fresh working directory. Run the cells in order in the same kernel. Keep the EfficientNet-B0 cells enabled even if your primary interest is MobileNetV3-Small. Check the inventory and split counts before training. If a verification fails, check paths, versions and image identities before continuing.
 
 ```text
 otoscopic-v3/raw/
